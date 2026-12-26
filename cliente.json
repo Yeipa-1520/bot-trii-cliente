@@ -1,0 +1,16 @@
+{
+  "client_id": "https://Yeipa-1520.github.io/bot-trii-cliente/cliente.json",
+  "client_name": "Bot Trii personal (solo lectura)",
+  "redirect_uris": [
+    "http://localhost:8765/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "profile:read balance:read portfolio:read profits:read movements:read market:read"
+}
