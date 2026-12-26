@@ -1,5 +1,5 @@
 {
-  "client_id": "https://Yeipa-1520.github.io/bot-trii-cliente/cliente.json",
+  "client_id": "https://yeipa-1520.github.io/bot-trii-cliente/cliente.json",
   "client_name": "Bot Trii personal (solo lectura)",
   "redirect_uris": [
     "http://localhost:8765/callback"
